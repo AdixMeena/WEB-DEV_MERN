@@ -6,7 +6,7 @@ low = 0
 k = 5
 
 while low <= high:
-asfdghfdsadfaerwrsgtdewardgtwsa
+
     
     mid = (low+high)//2
     if mid > k:
