@@ -29,9 +29,6 @@ function j()
     alert("hi");
 }
 
-
-
-
 document.querySelector(".k").addEventListener("click", k);
 function k()
 {
