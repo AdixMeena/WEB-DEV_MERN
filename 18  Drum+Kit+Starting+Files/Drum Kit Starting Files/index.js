@@ -16,7 +16,6 @@ function s()
 {
     alert("hi");
 }
-
 document.querySelector(".d").addEventListener("click", d);
 function d()
 {
