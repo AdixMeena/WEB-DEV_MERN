@@ -22,6 +22,7 @@ function d()
     alert("hi");
 }
 
+
 document.querySelector(".j").addEventListener("click", j);
 function j()
 {
