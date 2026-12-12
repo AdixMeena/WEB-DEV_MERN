@@ -23,6 +23,8 @@ function d()
 }
 
 
+
+
 document.querySelector(".j").addEventListener("click", j);
 function j()
 {
